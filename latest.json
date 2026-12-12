@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0",
   "min_supported": "0.1.0",
-  "notes": "First beta on the new Scriptaz channel.",
+  "notes": "Windows release with the updated Scriptaz theme experience.",
+  "version": "0.1.4",
   "mac": {
-    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.0/Scriptaz.dmg",
-    "sha256": ""
+    "sha256": "",
+    "url": ""
   },
   "win": {
-    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.0/Scriptaz-Setup.exe",
-    "sha256": "b7df17e2104da651ea3baef9ace545b8a5b54b2f9fd6d77da670a8e3d810acfb"
+    "sha256": "dfa065dac6855d62bdf01b26d31169c703750304f86f255fc1a0e3db1caf340f",
+    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.4/Scriptaz-Setup.exe"
   }
 }
