@@ -1,13 +1,13 @@
 {
-  "win": {
-    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.9/Scriptaz-Setup.exe",
-    "sha256": "ffb26351bc27db9a535cbab7332e802dbbd12c820a7de0bc798162190492fdfc"
-  },
   "notes": "Windows release with the updated Scriptaz theme experience.",
+  "version": "0.1.10",
   "mac": {
-    "url": "",
-    "sha256": ""
+    "sha256": "",
+    "url": ""
   },
   "min_supported": "0.1.0",
-  "version": "0.1.9"
+  "win": {
+    "sha256": "9ac300f3ef61e7f1bc2373cac3d246cf9eda3a11b84906682d676af0ac825e7a",
+    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.10/Scriptaz-Setup.exe"
+  }
 }
