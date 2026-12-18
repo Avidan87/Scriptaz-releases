@@ -1,13 +1,13 @@
 {
-  "notes": "Windows release with the updated Scriptaz theme experience.",
-  "version": "0.1.10",
-  "mac": {
-    "sha256": "",
-    "url": ""
-  },
-  "min_supported": "0.1.0",
+  "notes": "More reliable Windows updates, with your control panel and saved settings ready after installation.",
   "win": {
-    "sha256": "9ac300f3ef61e7f1bc2373cac3d246cf9eda3a11b84906682d676af0ac825e7a",
-    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.10/Scriptaz-Setup.exe"
-  }
+    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.11/Scriptaz-Setup.exe",
+    "sha256": "e3726805a1defb095c953e7aa9953811ad16ad75f27729ad1b027f4ee080b163"
+  },
+  "mac": {
+    "url": "",
+    "sha256": ""
+  },
+  "version": "0.1.11",
+  "min_supported": "0.1.0"
 }
