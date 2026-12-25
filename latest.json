@@ -1,13 +1,13 @@
 {
-  "win": {
-    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.13/Scriptaz-Setup.exe",
-    "sha256": "37760d693c4f1f9fdac0bed8c404cc23bca44d417a0b7c4e4dd56887bf777a50"
-  },
-  "notes": "• Confirm before removing a liked verse.\r\n• See what's new when an update is ready.",
-  "version": "0.1.13",
+  "version": "0.1.14",
+  "notes": "Scriptaz now checks for updates every hour.",
   "mac": {
     "url": "",
     "sha256": ""
+  },
+  "win": {
+    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.14/Scriptaz-Setup.exe",
+    "sha256": "ad5f2284b5c6d1087cbd1990f38313b970f53256ee9ace683bd5e6d70b4c5db9"
   },
   "min_supported": "0.1.0"
 }
