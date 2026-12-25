@@ -1,13 +1,13 @@
 {
+  "version": "0.1.12",
   "notes": "More reliable Windows updates, with your control panel and saved settings ready after installation.",
   "win": {
-    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.11/Scriptaz-Setup.exe",
-    "sha256": "e3726805a1defb095c953e7aa9953811ad16ad75f27729ad1b027f4ee080b163"
+    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.12/Scriptaz-Setup.exe",
+    "sha256": "40323dcc1ba14e5edd888a7ffc35bf9633f6349c5a51c7faf4caa6fc44bed609"
   },
   "mac": {
     "url": "",
     "sha256": ""
   },
-  "version": "0.1.11",
   "min_supported": "0.1.0"
 }
