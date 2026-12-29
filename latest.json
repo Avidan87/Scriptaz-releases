@@ -1,13 +1,13 @@
 {
-  "version": "0.1.14",
-  "notes": "Scriptaz now checks for updates every hour.",
   "mac": {
     "url": "",
     "sha256": ""
   },
+  "version": "0.1.15",
   "win": {
-    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.14/Scriptaz-Setup.exe",
-    "sha256": "ad5f2284b5c6d1087cbd1990f38313b970f53256ee9ace683bd5e6d70b4c5db9"
+    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.15/Scriptaz-Setup.exe",
+    "sha256": "0d4f5e52a8493e4b72e3c71fe9ccc2e2d7a6ec215f985ca718d681719ccb3497"
   },
+  "notes": "• Find liked verses by reference or remembered words.\r\n• A clearer Likes button on the control panel.\r\n• Improved layout for smaller Windows screens.",
   "min_supported": "0.1.0"
 }
