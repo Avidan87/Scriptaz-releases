@@ -1,13 +1,13 @@
 {
+  "notes": "A refreshed dark theme with neutral charcoal and soft sage accents.",
+  "version": "0.1.16",
   "mac": {
-    "url": "",
-    "sha256": ""
+    "sha256": "",
+    "url": ""
   },
-  "version": "0.1.15",
+  "min_supported": "0.1.0",
   "win": {
-    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.15/Scriptaz-Setup.exe",
-    "sha256": "0d4f5e52a8493e4b72e3c71fe9ccc2e2d7a6ec215f985ca718d681719ccb3497"
-  },
-  "notes": "• Find liked verses by reference or remembered words.\r\n• A clearer Likes button on the control panel.\r\n• Improved layout for smaller Windows screens.",
-  "min_supported": "0.1.0"
+    "sha256": "fcd1e13fd8e21f67982a475be48a10262545cfaec17592a75c8290b8f193d2d0",
+    "url": "https://github.com/Avidan87/Scriptaz-releases/releases/download/v0.1.16/Scriptaz-Setup.exe"
+  }
 }
